@@ -254,29 +254,5 @@
     "url": "https://huggingface.co/blog/mistral-large4",
     "date": "Thu, 29 Oct 2026 00:00:00 GMT",
     "detectedAt": "2026-10-30T12:36:20.317Z"
-  },
-  {
-    "model": "GPT-6",
-    "source": "OpenAI",
-    "title": "Retell uses OpenAI models to help power 100M monthly calls",
-    "url": "https://openai.com/index/retell-ai",
-    "date": "Tue, 27 Oct 2026 15:00:00 GMT",
-    "detectedAt": "2026-10-29T12:44:33.682Z"
-  },
-  {
-    "model": "GPT-6.1",
-    "source": "OpenAI",
-    "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-    "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-    "date": "Mon, 26 Oct 2026 13:45:00 GMT",
-    "detectedAt": "2026-10-29T12:44:33.682Z"
-  },
-  {
-    "model": "Gemini 4 Carbon",
-    "source": "Google DeepMind",
-    "title": "Gemini 4 Carbon: Our next frontier model",
-    "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-    "date": "Wed, 28 Oct 2026 17:00:58 +0000",
-    "detectedAt": "2026-10-29T12:44:33.892Z"
   }
 ]
