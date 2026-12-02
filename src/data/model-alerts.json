@@ -1,5 +1,13 @@
 [
   {
+    "model": "DR Tulu 2",
+    "source": "Hugging Face",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "date": "Tue, 01 Dec 2026 15:56:55 GMT",
+    "detectedAt": "2026-12-02T01:55:01.987Z"
+  },
+  {
     "model": "GPT-6",
     "source": "OpenAI",
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
