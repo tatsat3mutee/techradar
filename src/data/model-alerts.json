@@ -1,5 +1,21 @@
 [
   {
+    "model": "GPT-6.2",
+    "source": "OpenAI",
+    "title": "Momentic builds software tests that adapt as products change",
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+    "detectedAt": "2026-12-03T06:51:00.728Z"
+  },
+  {
+    "model": "MolmoWeb 2",
+    "source": "Hugging Face",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "date": "Wed, 02 Dec 2026 15:59:23 GMT",
+    "detectedAt": "2026-12-03T06:51:00.857Z"
+  },
+  {
     "model": "DR Tulu 2",
     "source": "Hugging Face",
     "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
