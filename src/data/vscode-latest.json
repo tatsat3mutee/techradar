@@ -1,8 +1,8 @@
 {
-  "version": "1.149.0",
-  "date": "2026-12-02",
-  "link": "https://github.com/microsoft/vscode/releases/tag/1.149.0",
-  "description": "https://code.visualstudio.com/updates/v1_149",
-  "fetchedAt": "2026-12-07T18:57:48.868Z",
+  "version": "1.150.0",
+  "date": "2026-12-09",
+  "link": "https://github.com/microsoft/vscode/releases/tag/1.150.0",
+  "description": "https://code.visualstudio.com/updates/v1_150",
+  "fetchedAt": "2026-12-09T20:28:29.669Z",
   "source": "github"
 }
