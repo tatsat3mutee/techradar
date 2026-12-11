@@ -1,5 +1,29 @@
 [
   {
+    "model": "GPT-6.3",
+    "source": "OpenAI",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "date": "Fri, 11 Dec 2026 19:00:00 GMT",
+    "detectedAt": "2026-12-11T23:10:36.771Z"
+  },
+  {
+    "model": "GPT-6",
+    "source": "OpenAI",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+    "detectedAt": "2026-12-11T23:10:36.771Z"
+  },
+  {
+    "model": "GPT-6.2",
+    "source": "OpenAI",
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "date": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "detectedAt": "2026-12-11T23:10:36.772Z"
+  },
+  {
     "model": "GPT-6.2",
     "source": "OpenAI",
     "title": "Reconstructing molecular structures with AI",
@@ -222,13 +246,5 @@
     "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
     "date": "Tue, 10 Nov 2026 16:03:47 +0000",
     "detectedAt": "2026-11-12T14:58:05.902Z"
-  },
-  {
-    "model": "Gemini 4 Carbon is now available",
-    "source": "Google DeepMind",
-    "title": "Gemini 4 Carbon is now available",
-    "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-    "date": "Tue, 10 Nov 2026 16:03:47 +0000",
-    "detectedAt": "2026-11-11T13:56:59.006Z"
   }
 ]
