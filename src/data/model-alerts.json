@@ -1,5 +1,29 @@
 [
   {
+    "model": "GPT-6",
+    "source": "OpenAI",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "date": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "detectedAt": "2026-12-16T02:08:38.337Z"
+  },
+  {
+    "model": "GPT-6.1",
+    "source": "OpenAI",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "date": "Tue, 15 Dec 2026 08:00:00 GMT",
+    "detectedAt": "2026-12-16T02:08:38.337Z"
+  },
+  {
+    "model": "Gemini 4 is helping scientists accelerate their research",
+    "source": "Google DeepMind",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "date": "Tue, 15 Dec 2026 17:53:30 +0000",
+    "detectedAt": "2026-12-16T02:08:38.472Z"
+  },
+  {
     "model": "GPT-6.3",
     "source": "OpenAI",
     "title": "Introducing GPT‑6.3 Astra",
@@ -246,13 +270,5 @@
     "url": "https://openai.com/index/step-toward-defining-the-standard-model",
     "date": "Sun, 15 Nov 2026 22:00:01 GMT",
     "detectedAt": "2026-11-16T15:28:01.579Z"
-  },
-  {
-    "model": "Gemini 4 Hydrogen",
-    "source": "Google DeepMind",
-    "title": "Introducing Gemini 4 Hydrogen",
-    "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-    "date": "Thu, 12 Nov 2026 18:00:50 +0000",
-    "detectedAt": "2026-11-15T13:47:35.415Z"
   }
 ]
