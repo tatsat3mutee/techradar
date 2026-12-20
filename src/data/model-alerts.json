@@ -5,6 +5,22 @@
     "title": "Introducing GPT-Live-1.2 with full-duplex video",
     "url": "https://openai.com/index/introducing-gpt-live-1-2",
     "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "detectedAt": "2026-12-20T11:54:38.692Z"
+  },
+  {
+    "model": "Qwen4",
+    "source": "Hugging Face",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "detectedAt": "2026-12-20T11:54:38.832Z"
+  },
+  {
+    "model": "GPT-Live-1.2 with full-duplex video GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "source": "OpenAI",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "date": "Fri, 18 Dec 2026 08:00:00 GMT",
     "detectedAt": "2026-12-19T11:47:11.827Z"
   },
   {
@@ -278,45 +294,5 @@
     "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
     "date": "Wed, 18 Nov 2026 21:35:43 +0000",
     "detectedAt": "2026-11-20T15:13:44.968Z"
-  },
-  {
-    "model": "GPT-6",
-    "source": "OpenAI",
-    "title": "Advancing chip design with OpenAI models",
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "date": "Wed, 18 Nov 2026 00:00:00 GMT",
-    "detectedAt": "2026-11-19T15:34:47.001Z"
-  },
-  {
-    "model": "GPT-6.2 Astra and Sol Introducing GPT",
-    "source": "OpenAI",
-    "title": "Introducing GPT-6.2 Astra and Sol",
-    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-    "date": "Tue, 17 Nov 2026 17:45:00 GMT",
-    "detectedAt": "2026-11-19T15:34:47.001Z"
-  },
-  {
-    "model": "GPT-6.2",
-    "source": "OpenAI",
-    "title": "Introducing GPT-6.2 Astra and Sol",
-    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-    "date": "Tue, 17 Nov 2026 17:45:00 GMT",
-    "detectedAt": "2026-11-19T15:34:47.002Z"
-  },
-  {
-    "model": "ChatGPT for Sales Explore the new Sales plugin and 30",
-    "source": "OpenAI",
-    "title": "Introducing ChatGPT for Sales",
-    "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-    "date": "Tue, 17 Nov 2026 08:00:00 GMT",
-    "detectedAt": "2026-11-19T15:34:47.002Z"
-  },
-  {
-    "model": "Gemini 4 Neon",
-    "source": "Google DeepMind",
-    "title": "Introducing Gemini 4 Neon",
-    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "date": "Wed, 18 Nov 2026 21:35:43 +0000",
-    "detectedAt": "2026-11-19T15:34:47.171Z"
   }
 ]
