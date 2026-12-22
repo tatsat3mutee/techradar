@@ -1,5 +1,21 @@
 [
   {
+    "model": "GPT-6.3",
+    "source": "OpenAI",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "detectedAt": "2026-12-22T13:47:55.241Z"
+  },
+  {
+    "model": "GPT-6.2",
+    "source": "OpenAI",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "detectedAt": "2026-12-22T13:47:55.242Z"
+  },
+  {
     "model": "GPT-Live-1.2 with full-duplex video GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
     "source": "OpenAI",
     "title": "Introducing GPT-Live-1.2 with full-duplex video",
