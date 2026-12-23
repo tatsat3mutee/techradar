@@ -2,6 +2,22 @@
   {
     "model": "GPT-6.3",
     "source": "OpenAI",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "date": "Tue, 22 Dec 2026 19:00:00 GMT",
+    "detectedAt": "2026-12-23T13:29:48.488Z"
+  },
+  {
+    "model": "GPT-6.2",
+    "source": "OpenAI",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "detectedAt": "2026-12-23T13:29:48.490Z"
+  },
+  {
+    "model": "GPT-6.3",
+    "source": "OpenAI",
     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "date": "Mon, 21 Dec 2026 00:00:00 GMT",
@@ -278,13 +294,5 @@
     "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
     "date": "Mon, 23 Nov 2026 08:00:00 GMT",
     "detectedAt": "2026-11-24T17:24:56.577Z"
-  },
-  {
-    "model": "GPT-6",
-    "source": "OpenAI",
-    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-    "url": "https://openai.com/business/customer-stories/hebbia",
-    "date": "Fri, 20 Nov 2026 00:00:00 GMT",
-    "detectedAt": "2026-11-22T14:25:03.151Z"
   }
 ]
