@@ -5,6 +5,14 @@
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "url": "https://openai.com/index/chatgpt-financial-services-updates",
     "date": "Tue, 22 Dec 2026 19:00:00 GMT",
+    "detectedAt": "2026-12-25T13:28:10.663Z"
+  },
+  {
+    "model": "GPT-6.3",
+    "source": "OpenAI",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "date": "Tue, 22 Dec 2026 19:00:00 GMT",
     "detectedAt": "2026-12-24T13:37:40.299Z"
   },
   {
@@ -294,13 +302,5 @@
     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "date": "Tue, 24 Nov 2026 13:00:00 GMT",
     "detectedAt": "2026-11-25T17:01:10.611Z"
-  },
-  {
-    "model": "GPT-6",
-    "source": "OpenAI",
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-    "date": "Mon, 23 Nov 2026 08:00:00 GMT",
-    "detectedAt": "2026-11-24T17:24:56.577Z"
   }
 ]
